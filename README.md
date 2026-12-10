@@ -1,12 +1,13 @@
 # 📊 macrooOracle
 
-**Financial Data MCP Server** — 8 tools | Part of [ToolOracle](https://tooloracle.io)
+> **Status (2026-12-10): not served.** `https://tooloracle.io/macroo/mcp/` answers HTTP 404. US macro data is served by MacroOracle at `https://tooloracle.io/macro/mcp/` (sources: Federal Reserve Board, NY Fed and BLS primary sources; FRED-only series unavailable).
+
+**Financial Data MCP Server** | Part of [ToolOracle](https://tooloracle.io)
 
 ![Tools](https://img.shields.io/badge/MCP_Tools-8-10B898?style=flat-square)
-![Status](https://img.shields.io/badge/Status-Live-00C853?style=flat-square)
-![Tier](https://img.shields.io/badge/Tier-Free-2196F3?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Not_served-9E9E9E?style=flat-square)
 
-## Quick Connect
+## Quick Connect (not served: endpoint answers HTTP 404)
 
 ```bash
 # Claude Desktop / Cursor / Windsurf
@@ -40,27 +41,21 @@ npx -y mcp-remote https://tooloracle.io/macroo/mcp/
 
 ## Pricing
 
-| Tier | Rate Limit | Price |
-|------|-----------|-------|
-| Free | 100 calls/day | €0 |
-| Pro | 10,000 calls/day | €29/month |
-| Enterprise | Unlimited | Custom |
-
-> Free tier includes all tools with rate limiting. Upgrade for higher limits and priority support.
+Not available: the endpoint is not served (no free tier, no paid tier). ToolOracle's paid endpoints (x402-v2, USDC on Base) are listed at https://tooloracle.io/.well-known/x402.
 
 ## Part of ToolOracle
 
-macrooOracle is one of **42 specialized MCP servers** in the [ToolOracle](https://tooloracle.io) ecosystem — the largest collection of production-ready MCP tools for AI agents.
+macrooOracle is one of **42 specialized MCP servers** in the [ToolOracle](https://tooloracle.io) ecosystem.
 
 
 
 **Related Oracles:**
 - [FeedOracle](https://feedoracle.io) — Evidence-grade compliance data infrastructure
-- [ToolOracle](https://tooloracle.io) — 42 Oracles, 390+ MCP Tools
+- [ToolOracle](https://tooloracle.io) — MCP server platform
 
 ## Links
 
-- 🌐 Live: `https://tooloracle.io/macroo/mcp/`
+- 🌐 Endpoint (not served, HTTP 404): `https://tooloracle.io/macroo/mcp/`
 - 📚 Docs: [tooloracle.io/docs](https://tooloracle.io/docs)
 - 🏠 Platform: [tooloracle.io](https://tooloracle.io)
 
